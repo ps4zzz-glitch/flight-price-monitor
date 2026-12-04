@@ -1,0 +1,119 @@
+{
+  "ok": true,
+  "data": {
+    "query": {
+      "from": {
+        "code": "SHA",
+        "name": "SHA"
+      },
+      "to": {
+        "code": "SHA",
+        "name": "SHA"
+      },
+      "depart_dates": [
+        "2026-12-18"
+      ],
+      "return_dates": [
+        "2026-12-18"
+      ],
+      "platforms": [
+        "qunar",
+        "tongcheng"
+      ],
+      "threshold": 0,
+      "query_time": "2026-12-04 01:56:20"
+    },
+    "results": [
+      {
+        "platform": "tongcheng",
+        "from": "BJS",
+        "to": "SHA",
+        "date": "2026-12-15",
+        "price": 400.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-04 01:52:21"
+      },
+      {
+        "platform": "qunar",
+        "from": "SHA",
+        "to": "BJS",
+        "date": "2026-12-18",
+        "price": 440.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-04 01:56:00"
+      },
+      {
+        "platform": "tongcheng",
+        "from": "SHA",
+        "to": "BJS",
+        "date": "2026-12-18",
+        "price": 400.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-04 01:56:20"
+      }
+    ],
+    "summary": [
+      {
+        "from": "BJS",
+        "to": "SHA",
+        "date": "2026-12-15",
+        "per_platform": {
+          "tongcheng": 400.0
+        },
+        "min_price": 400.0,
+        "best_platform": "tongcheng",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      },
+      {
+        "from": "SHA",
+        "to": "BJS",
+        "date": "2026-12-18",
+        "per_platform": {
+          "qunar": 440.0,
+          "tongcheng": 400.0
+        },
+        "min_price": 400.0,
+        "best_platform": "tongcheng",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      }
+    ],
+    "trend": {
+      "2026-12-15": {
+        "tongcheng": [
+          {
+            "t": "2026-12-04 01:52:21",
+            "v": 400.0
+          }
+        ]
+      },
+      "2026-12-18": {
+        "qunar": [
+          {
+            "t": "2026-12-04 01:56:00",
+            "v": 440.0
+          }
+        ],
+        "tongcheng": [
+          {
+            "t": "2026-12-04 01:56:20",
+            "v": 400.0
+          }
+        ]
+      }
+    },
+    "generated_at": "2026-12-04T01:56:50.292664Z"
+  }
+}
