@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>机票比价 · SHA⇄SHA</title>
+<title>机票比价 · BJS⇄BJS</title>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#f0f2f7;--card:#fff;--border:#e8eaef;--text:#1a1d29;--sub:#6b7280;
@@ -58,18 +58,18 @@ canvas{width:100%;border-radius:8px;background:#fafbff;display:block}
 <body>
 <div class="page">
   <div class="hero">
-    <h1>✈️ SHA（SHA）⇄ SHA（SHA）</h1>
-    <div class="sub">机票多平台价格监控 · 2026-12-04 01:56:20 · 数据仅供参考</div>
+    <h1>✈️ BJS（BJS）⇄ BJS（BJS）</h1>
+    <div class="sub">机票多平台价格监控 · 2026-12-04 02:16:18 · 数据仅供参考</div>
   </div>
   <div class="card">
     <div class="card-title">📊 比价结果</div>
     <div class="table-wrap">
       <table>
         <thead><tr><th>航线/日期</th><th><span class='dot' style='background:#FF4500'></span>去哪儿</th><th><span class='dot' style='background:#7C3AED'></span>同程</th><th>最低价</th><th>最低价航班</th><th>起降时间</th></tr></thead>
-        <tbody><tr><td><span class='tag-d'>去程</span> 2026-12-15</td><td class='na'>—</td><td class='best'>¥400</td><td class='best'>¥400</td><td><br><span class='badge' style='background:#7C3AED'>同程</span></td><td class='time'><br>→ </td></tr><tr><td><span class='tag-r'>回程</span> 2026-12-18</td><td>¥440</td><td class='best'>¥400</td><td class='best'>¥400</td><td><br><span class='badge' style='background:#7C3AED'>同程</span></td><td class='time'><br>→ </td></tr></tbody>
+        <tbody><tr><td><span class='tag-r'>回程</span> 2026-12-08</td><td class='na'>—</td><td class='best'>¥760</td><td class='best'>¥760</td><td><br><span class='badge' style='background:#7C3AED'>同程</span></td><td class='time'><br>→ </td></tr><tr><td><span class='tag-r'>回程</span> 2026-12-09</td><td class='best'>¥537</td><td>¥800</td><td class='best'>¥537</td><td><br><span class='badge' style='background:#FF4500'>去哪儿</span></td><td class='time'><br>→ </td></tr><tr><td><span class='tag-d'>去程</span> 2026-12-13</td><td class='best'>¥539</td><td>¥700</td><td class='best'>¥539</td><td><br><span class='badge' style='background:#FF4500'>去哪儿</span></td><td class='time'><br>→ </td></tr><tr><td><span class='tag-d'>去程</span> 2026-12-14</td><td class='best'>¥519</td><td>¥600</td><td class='best'>¥519</td><td><br><span class='badge' style='background:#FF4500'>去哪儿</span></td><td class='time'><br>→ </td></tr></tbody>
       </table>
     </div>
-    <div class='total'><span class='total-lbl'>往返合计最低</span><span class='total-p'>¥800</span><span class='total-sub'>去程 2026-12-18 ¥400 ＋ 回程 2026-12-18 ¥400</span></div>
+    <div class='total'><span class='total-lbl'>往返合计最低</span><span class='total-p'>¥1074</span><span class='total-sub'>去程 2026-12-09 ¥537 ＋ 回程 2026-12-09 ¥537</span></div>
   </div>
   <div class="card">
     <div class="card-title">📈 价格走势（近7天，多平台）</div>
@@ -81,7 +81,7 @@ canvas{width:100%;border-radius:8px;background:#fafbff;display:block}
   <div class="footer">由 flight-price-monitor 自动生成 · 去哪儿、同程 · 以实际购票页面为准</div>
 </div>
 <script>
-const TD={"2026-12-15": {"tongcheng": [{"t": "2026-12-04 01:52:21", "v": 400.0}]}, "2026-12-18": {"qunar": [{"t": "2026-12-04 01:56:00", "v": 440.0}], "tongcheng": [{"t": "2026-12-04 01:56:20", "v": 400.0}]}};const CM={"qunar": "#FF4500", "tongcheng": "#7C3AED"};const NM={"qunar": "去哪儿", "tongcheng": "同程"};
+const TD={"2026-12-08": {"tongcheng": [{"t": "2026-12-04 02:13:31", "v": 760.0}]}, "2026-12-09": {"tongcheng": [{"t": "2026-12-04 02:13:59", "v": 800.0}], "qunar": [{"t": "2026-12-04 02:14:55", "v": 537.0}]}, "2026-12-13": {"tongcheng": [{"t": "2026-12-04 02:15:17", "v": 700.0}], "qunar": [{"t": "2026-12-04 02:16:01", "v": 539.0}]}, "2026-12-14": {"tongcheng": [{"t": "2026-12-04 02:15:37", "v": 600.0}], "qunar": [{"t": "2026-12-04 02:16:18", "v": 519.0}]}};const CM={"qunar": "#FF4500", "tongcheng": "#7C3AED"};const NM={"qunar": "去哪儿", "tongcheng": "同程"};
 var allDates=Object.keys(TD).sort(),idx=0;
 var cv=document.getElementById('cv'),nd=document.getElementById('nd'),ctx=cv?cv.getContext('2d'):null;
 function tabs(){var el=document.getElementById('tabs');if(!el)return;el.innerHTML='';
