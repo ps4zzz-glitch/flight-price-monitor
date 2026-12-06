@@ -11,157 +11,155 @@
         "name": "BJS"
       },
       "depart_dates": [
-        "2026-12-08",
-        "2026-12-09"
+        "2026-10-06"
       ],
       "return_dates": [
-        "2026-12-08",
-        "2026-12-09"
+        "2026-10-06"
       ],
       "platforms": [
         "qunar",
         "tongcheng"
       ],
       "threshold": 0,
-      "query_time": "2026-12-04 02:16:18"
+      "query_time": "2026-12-06 21:14:04"
     },
     "results": [
       {
-        "platform": "tongcheng",
-        "from": "BJS",
-        "to": "LJG",
-        "date": "2026-12-08",
-        "price": 760.0,
+        "platform": "qunar",
+        "from": "LZO",
+        "to": "BJS",
+        "date": "2026-10-01",
+        "price": 540.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-04 02:13:31"
+        "fetched_at": "2026-12-06 21:09:21"
+      },
+      {
+        "platform": "qunar",
+        "from": "LZO",
+        "to": "BJS",
+        "date": "2026-10-02",
+        "price": 540.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-06 21:09:31"
       },
       {
         "platform": "tongcheng",
-        "from": "BJS",
-        "to": "LJG",
-        "date": "2026-12-09",
-        "price": 800.0,
+        "from": "LZO",
+        "to": "BJS",
+        "date": "2026-09-30",
+        "price": 540.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-04 02:13:59"
+        "fetched_at": "2026-12-06 21:09:51"
+      },
+      {
+        "platform": "tongcheng",
+        "from": "LZO",
+        "to": "BJS",
+        "date": "2026-10-01",
+        "price": 540.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-06 21:10:10"
+      },
+      {
+        "platform": "tongcheng",
+        "from": "LZO",
+        "to": "BJS",
+        "date": "2026-10-02",
+        "price": 540.0,
+        "airline": "",
+        "flight_no": "",
+        "depart_time": "",
+        "arrive_time": "",
+        "fetched_at": "2026-12-06 21:10:31"
       },
       {
         "platform": "qunar",
         "from": "BJS",
-        "to": "LJG",
-        "date": "2026-12-09",
-        "price": 537.0,
+        "to": "LZO",
+        "date": "2026-10-06",
+        "price": 490.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-04 02:14:55"
+        "fetched_at": "2026-12-06 21:13:43"
       },
       {
         "platform": "tongcheng",
-        "from": "LJG",
-        "to": "BJS",
-        "date": "2026-12-13",
-        "price": 700.0,
+        "from": "BJS",
+        "to": "LZO",
+        "date": "2026-10-06",
+        "price": 490.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-04 02:15:17"
-      },
-      {
-        "platform": "tongcheng",
-        "from": "LJG",
-        "to": "BJS",
-        "date": "2026-12-14",
-        "price": 600.0,
-        "airline": "",
-        "flight_no": "",
-        "depart_time": "",
-        "arrive_time": "",
-        "fetched_at": "2026-12-04 02:15:37"
-      },
-      {
-        "platform": "qunar",
-        "from": "LJG",
-        "to": "BJS",
-        "date": "2026-12-13",
-        "price": 539.0,
-        "airline": "",
-        "flight_no": "",
-        "depart_time": "",
-        "arrive_time": "",
-        "fetched_at": "2026-12-04 02:16:01"
-      },
-      {
-        "platform": "qunar",
-        "from": "LJG",
-        "to": "BJS",
-        "date": "2026-12-14",
-        "price": 519.0,
-        "airline": "",
-        "flight_no": "",
-        "depart_time": "",
-        "arrive_time": "",
-        "fetched_at": "2026-12-04 02:16:18"
+        "fetched_at": "2026-12-06 21:14:04"
       }
     ],
     "summary": [
       {
         "from": "BJS",
-        "to": "LJG",
-        "date": "2026-12-08",
+        "to": "LZO",
+        "date": "2026-10-06",
         "per_platform": {
-          "tongcheng": 760.0
+          "qunar": 490.0,
+          "tongcheng": 490.0
         },
-        "min_price": 760.0,
+        "min_price": 490.0,
+        "best_platform": "qunar",
+        "best_flight": "",
+        "best_depart_time": "",
+        "best_arrive_time": ""
+      },
+      {
+        "from": "LZO",
+        "to": "BJS",
+        "date": "2026-09-30",
+        "per_platform": {
+          "tongcheng": 540.0
+        },
+        "min_price": 540.0,
         "best_platform": "tongcheng",
         "best_flight": "",
         "best_depart_time": "",
         "best_arrive_time": ""
       },
       {
-        "from": "BJS",
-        "to": "LJG",
-        "date": "2026-12-09",
+        "from": "LZO",
+        "to": "BJS",
+        "date": "2026-10-01",
         "per_platform": {
-          "tongcheng": 800.0,
-          "qunar": 537.0
+          "qunar": 540.0,
+          "tongcheng": 540.0
         },
-        "min_price": 537.0,
+        "min_price": 540.0,
         "best_platform": "qunar",
         "best_flight": "",
         "best_depart_time": "",
         "best_arrive_time": ""
       },
       {
-        "from": "LJG",
+        "from": "LZO",
         "to": "BJS",
-        "date": "2026-12-13",
+        "date": "2026-10-02",
         "per_platform": {
-          "tongcheng": 700.0,
-          "qunar": 539.0
+          "qunar": 540.0,
+          "tongcheng": 540.0
         },
-        "min_price": 539.0,
-        "best_platform": "qunar",
-        "best_flight": "",
-        "best_depart_time": "",
-        "best_arrive_time": ""
-      },
-      {
-        "from": "LJG",
-        "to": "BJS",
-        "date": "2026-12-14",
-        "per_platform": {
-          "tongcheng": 600.0,
-          "qunar": 519.0
-        },
-        "min_price": 519.0,
+        "min_price": 540.0,
         "best_platform": "qunar",
         "best_flight": "",
         "best_depart_time": "",
@@ -169,57 +167,57 @@
       }
     ],
     "trend": {
-      "2026-12-08": {
+      "2026-10-01": {
+        "qunar": [
+          {
+            "t": "2026-12-06 21:09:21",
+            "v": 540.0
+          }
+        ],
         "tongcheng": [
           {
-            "t": "2026-12-04 02:13:31",
-            "v": 760.0
+            "t": "2026-12-06 21:10:10",
+            "v": 540.0
           }
         ]
       },
-      "2026-12-09": {
-        "tongcheng": [
-          {
-            "t": "2026-12-04 02:13:59",
-            "v": 800.0
-          }
-        ],
+      "2026-10-02": {
         "qunar": [
           {
-            "t": "2026-12-04 02:14:55",
-            "v": 537.0
+            "t": "2026-12-06 21:09:31",
+            "v": 540.0
+          }
+        ],
+        "tongcheng": [
+          {
+            "t": "2026-12-06 21:10:31",
+            "v": 540.0
           }
         ]
       },
-      "2026-12-13": {
+      "2026-09-30": {
         "tongcheng": [
           {
-            "t": "2026-12-04 02:15:17",
-            "v": 700.0
-          }
-        ],
-        "qunar": [
-          {
-            "t": "2026-12-04 02:16:01",
-            "v": 539.0
+            "t": "2026-12-06 21:09:51",
+            "v": 540.0
           }
         ]
       },
-      "2026-12-14": {
-        "tongcheng": [
-          {
-            "t": "2026-12-04 02:15:37",
-            "v": 600.0
-          }
-        ],
+      "2026-10-06": {
         "qunar": [
           {
-            "t": "2026-12-04 02:16:18",
-            "v": 519.0
+            "t": "2026-12-06 21:13:43",
+            "v": 490.0
+          }
+        ],
+        "tongcheng": [
+          {
+            "t": "2026-12-06 21:14:04",
+            "v": 490.0
           }
         ]
       }
     },
-    "generated_at": "2026-12-04T02:16:24.843097Z"
+    "generated_at": "2026-12-06T21:14:16.088439Z"
   }
 }
